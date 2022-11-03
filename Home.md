@@ -1,2 +1,3 @@
 Welcome to the ORIU wiki!
-https://github.com/Berndinio/ORIU/issues/1
+
+[issue](https://github.com/Berndinio/ORIU/issues/1)
